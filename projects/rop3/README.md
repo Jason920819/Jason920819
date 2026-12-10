@@ -18,6 +18,15 @@ The original self-checking bench was rerun with Icarus Verilog 13.0. Smart and L
 
 The full sweep establishes agreement between the two implementations for the specified input space. A separately written oracle would also check for common errors in both.
 
+## Run the independent scoreboard
+
+```sh
+iverilog -g2012 -s rop3_tb -o rop3.vvp rtl/*.v tb/rop3_tb.sv
+vvp rop3.vvp
+```
+
+The published testbench builds its own truth-table oracle. It exercises every two-bit input combination, opcode and operand order across all three RTL implementations. It also checks an invalid input bubble.
+
 ## Project context
 
 Academic RTL design and verification project. This page includes the implementation RTL and summarizes the original regression. The published files contain no vector dumps or course collateral.

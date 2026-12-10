@@ -48,6 +48,21 @@ The controller sequences discovery, capture, demasking, codeword decode, and byt
 
 The regression findings are from the original project record. The cycle count covers the group as a whole. The clock value is the constraint used for synthesis.
 
+## Run the standalone payload regression
+
+The standalone RTL accepts an aligned 25 × 25 symbol and an explicit mask ID. It walks the Version 2 data modules, removes the mask, and decodes the Byte-mode payload. The archived location, symbol capture, and byte-read modules are also included below. The original simulation results above cover the original integrated decoder.
+
+From this directory, using Icarus Verilog and Python:
+
+```sh
+python -m pip install -r tb/requirements.txt
+python tb/generate_symbols.py
+iverilog -g2012 -s payload_tb -o build/payload.vvp rtl/qr_v2l_payload.sv tb/payload_tb.sv
+vvp build/payload.vvp
+```
+
+The bench uses independently generated QR symbols to test all eight masks, a 32-byte payload, and rejection of numeric mode. Finder detection, rotation recovery, and external SRAM timing belong to the original integrated decoder.
+
 ## Included RTL
 
 - [`find_location.v`](rtl/find_location.v) handles finder scanning and rotation detection.

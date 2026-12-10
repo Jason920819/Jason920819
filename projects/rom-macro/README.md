@@ -23,6 +23,15 @@ The timing controller coordinates precharge, wordline selection, and sense enabl
 
 The extracted result added 0.220 ns of access time under the reported conditions. The project report documents readback checks at the four corners of the array. The figures are from simulation.
 
+## Run the digital read model
+
+```sh
+iverilog -g2012 -s rom_tb -o rom.vvp rtl/rom_read_model.sv tb/rom_tb.sv
+vvp rom.vvp
+```
+
+The standalone RTL models the precharge and sense sequence with generated contents. Its bench checks all 256 addresses, read timing, latched address behavior, and reset during a read. The custom layout results above come from the original transistor-level team implementation.
+
 ## Project context
 
 Team academic project. The figures describe the team implementation. This portfolio page summarizes the read path and reported measurements.
