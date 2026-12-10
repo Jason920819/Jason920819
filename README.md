@@ -10,10 +10,10 @@ I build Verilog designs, verify their behavior, and study how timing and layout 
 
 | Project | Engineering focus | Evidence |
 | --- | --- | --- |
-| [QR Code Decoder RTL](projects/qr-code-decoder/) | SRAM-backed image scanning, rotation handling, and byte output | Highest-difficulty archived regression passed; 3 ns synthesis target |
-| [ROP3 RTL Equivalence Study](projects/rop3/) | Three RTL implementations of a ternary raster operation | 4,194,304 Smart-versus-LUT256 comparisons passed |
-| [512-bit ROM Macro](projects/rom-macro/) | Custom layout, sense timing, and extracted simulation | 1.785 ns post-layout access time at TT, 25 °C |
-| [FPGA VGA Game Controller](https://github.com/Jason920819/fpga-vga-game-controller) | Gameplay FSM, PS/2 keyboard, and procedural VGA graphics | Self-checking PS/2 and full-frame VGA simulations |
+| [QR Code Decoder RTL](https://github.com/Jason920819/qr-code-decoder-rtl) | SRAM-backed image scanning, rotation handling, and byte output | Synthetic full-image regression covers all orientations and two symbols per image |
+| [ROP3 RTL Equivalence Study](https://github.com/Jason920819/rop3-rtl) | Three RTL implementations of a ternary raster operation | 4,194,304 Smart-versus-LUT256 comparisons passed |
+| [512-bit ROM Macro](https://github.com/Jason920819/rom-macro-rtl) | Custom layout, sense timing, and extracted simulation | 1.785 ns post-layout access time at TT, 25 °C |
+| [FPGA VGA Game Controller](https://github.com/Jason920819/fpga-vga-game-controller) | Original character and difficulty menus, PS/2, VGA, and score history | Integrated simulation covers both sprites, both speeds, and seven-segment scores |
 | [CUDA N-Body Particle Simulation](https://github.com/Jason920819/nbody-particle-simulation) | Direct-force CUDA kernels, shared-memory tiling, and Barnes–Hut | Original GPU solver and standalone CPU/GPU comparison harness |
 | [GrabCut GMM and Mask Refinement RTL](https://github.com/Jason920819/grabcut-gmm-rtl) | Team covariance, GMM scoring, and mask-refinement hardware | Original RTL with synthetic datapath and controller regressions |
 | [Lightweight AXI3 Interconnect](https://github.com/Jason920819/Light-weighted-AXI3) | Arbitration, channel buffering, and independent read/write admission | Simulation and post-route comparisons across design variants |
