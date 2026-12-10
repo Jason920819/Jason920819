@@ -1,0 +1,23 @@
+# FPGA VGA Game Controller
+
+A Verilog arcade game built around a gameplay state machine, PS/2 keyboard input, VGA graphics, and a seven-segment score display. The system runs the start, configuration, gameplay, and game-over screens in hardware.
+
+## Architecture
+
+```text
+PS/2 keyboard -> key events -> gameplay FSM and score logic -> seven-segment display
+                                        |
+                                        v
+VGA timing -> pixel coordinates -> pixel generator -> VGA output
+```
+
+- **Control.** The FSM switches screens, processes game events, and selects the display content. Score logic tracks the current, previous, and high scores.
+- **Display.** VGA pixel coordinates drive image address generation. The pixel path selects either the game background or the active sprite.
+- **Memory.** The original design reduced the stored resolution of backgrounds and sprites, then enlarged them during display. This fit the assets within the available memory.
+
+## Demonstration and project context
+
+The project archive includes implemented FPGA artifacts and a board demonstration. The report records checks for input, screen changes, and scoring. This was a two-person academic project. I contributed RTL coding, project planning, and documentation. The project page focuses on the hardware architecture and the display-memory trade-off.
+
+[Back to selected projects](../../README.md)
+

@@ -1,16 +1,24 @@
-## Hi there 👋
+# Chia-Sung Chang
 
-<!--
-**Jason920819/Jason920819** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Digital hardware design · Design verification · Physical design**
 
-Here are some ideas to get you started:
+I build Verilog designs, verify their behavior, and study how timing and layout affect the implementation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected hardware projects
+
+| Project | Engineering focus | Evidence |
+| --- | --- | --- |
+| [QR Code Decoder RTL](projects/qr-code-decoder/) | SRAM-backed image scanning, rotation handling, and byte output | Highest-difficulty archived regression passed; 3 ns synthesis target |
+| [ROP3 RTL Equivalence Study](projects/rop3/) | Three RTL implementations of a ternary raster operation | 4,194,304 Smart-versus-LUT256 comparisons passed |
+| [512-bit ROM Macro](projects/rom-macro/) | Custom layout, sense timing, and extracted simulation | 1.785 ns post-layout access time at TT, 25 °C |
+| [FPGA VGA Game Controller](projects/fpga-vga-game/) | PS/2 input, gameplay FSM, and memory-conscious VGA rendering | Implemented and demonstrated on FPGA |
+| [Lightweight AXI3 Interconnect](https://github.com/Jason920819/Light-weighted-AXI3) | Arbitration, channel buffering, and independent read/write admission | Simulation and post-route comparisons across design variants |
+
+## Technical focus
+
+- **RTL design** — Verilog, finite-state machines, datapath design, memory interfaces, FPGA integration
+- **Design verification** — self-checking testbenches, reference comparisons, exhaustive input sweeps, regression debug
+- **Implementation** — logic synthesis, timing and area reports, custom layout, parasitic extraction, pre- and post-layout simulation
+
+Project pages describe the design decisions, available evidence, and scope of each implementation.
+
