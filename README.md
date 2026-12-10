@@ -2,7 +2,7 @@
 
 **Digital hardware design · Design verification · Physical design**
 
-**pls give me a internship**
+**pls give me an internship**
 
 I build Verilog designs, verify their behavior, and study how timing and layout affect the implementation.
 
