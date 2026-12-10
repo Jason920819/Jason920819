@@ -11,6 +11,7 @@ I build Verilog designs, verify their behavior, and study how timing and layout 
 | Project | Engineering focus | Evidence |
 | --- | --- | --- |
 | [QR Code Decoder RTL](https://github.com/Jason920819/qr-code-decoder-rtl) | SRAM-backed image scanning, rotation handling, and byte output | Synthetic full-image regression covers all orientations and two symbols per image |
+| [Fixed-Point CNN RTL](https://github.com/Jason920819/fixed-point-cnn-rtl) | Three fixed-point convolutions, max pooling, a residual branch, global average pooling, and Softmax with banked SRAM | Self-checking Icarus Verilog testbenches with three end-to-end cases (`make test`) |
 | [ROP3 RTL Equivalence Study](https://github.com/Jason920819/rop3-rtl) | Three RTL implementations of a ternary raster operation | 4,194,304 Smart-versus-LUT256 comparisons passed |
 | [512-bit ROM Macro](https://github.com/Jason920819/rom-macro-rtl) | Custom layout, sense timing, and extracted simulation | 1.785 ns post-layout access time at TT, 25 °C |
 | [FPGA VGA Game Controller](https://github.com/Jason920819/fpga-vga-game-controller) | Original character and difficulty menus, PS/2, VGA, and score history | Integrated simulation covers both sprites, both speeds, and seven-segment scores |
