@@ -17,7 +17,7 @@ I build Verilog designs, verify their behavior, and study how timing and layout 
 | [FPGA VGA Game Controller](https://github.com/Jason920819/fpga-vga-game-controller) | Original character and difficulty menus, PS/2, VGA, and score history | Integrated simulation covers both sprites, both speeds, and seven-segment scores |
 | [CUDA N-Body Particle Simulation](https://github.com/Jason920819/nbody-particle-simulation) | Direct-force CUDA kernels, shared-memory tiling, and Barnes–Hut | Original GPU solver and standalone CPU/GPU comparison harness |
 | [GrabCut GMM and Mask Refinement RTL](https://github.com/Jason920819/grabcut-gmm-rtl) | Team covariance, GMM scoring, and mask-refinement hardware | Original RTL with synthetic datapath and controller regressions |
-| [Lightweight AXI3 Interconnect](https://github.com/Jason920819/Light-weighted-AXI3) | Arbitration, channel buffering, and independent read/write admission | Simulation and post-route comparisons across design variants |
+| [Lightweight AXI3 Interconnect](https://github.com/Jason920819/lightweight-axi3-interconnect) | Arbitration, channel buffering, and independent read/write admission | Simulation and post-route comparisons across design variants |
 
 ## Technical focus
 
